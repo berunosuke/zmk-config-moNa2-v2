@@ -32,6 +32,12 @@
             bindings = <&kp TAB>;
             key-positions = <11 12>;
         };
+
+        alt_tab {
+            bindings = <&kp LA(TAB)>;
+            key-positions = <22 23>;
+            timeout-ms = <40>;
+        };
     };
 
     behaviors {
@@ -82,41 +88,40 @@
 
         default_layer {
             bindings = <
-&lt 3 INT4        &kp SPACE         &kp U                 &kp L        &kp LS(INT_RO)                               &kp F          &kp W  &kp R  &kp Y    &lt 3 P
-&kp E             &kp I             &kp A                 &kp O        &custom_ht PERIOD COMMA                 &kp MINUS  &kp K          &kp T  &kp N  &kp S    &kp H
-&kp LEFT_CONTROL  &kp X             &kp C                 &kp V        &kp Q               &kp LEFT            &kp RIGHT  &kp G          &kp D  &kp M  &custom_ht J Z  &kp B
-&kp LALT          &kp LGUI          &mt LSHIFT SLASH      &lt 1 INT5   &mkp MB1            &mkp MB2            &kp ENTER  &kp BACKSPACE                           &lt 2 END
+&lt 3 INT4        &kp SPACE         &kp U                 &kp L               &kp LS(INT_RO)                                   &kp F          &kp W          &kp R          &kp Y           &lt 3 P
+&kp E             &kp I             &kp A                 &kp O               &custom_ht PERIOD COMMA              &kp UP      &kp K          &kp T          &kp N          &kp S           &kp H
+&kp LEFT_CONTROL  &custom_ht X C    &kp V                 &custom_ht Q MINUS  &kp DOWN                 &kp LEFT    &kp RIGHT   &kp G          &kp D          &kp M          &custom_ht J Z  &kp B
+&mt LALT F7       &kp LGUI          &mt LSHIFT SLASH      &lt 1 INT5          &mkp MB1                 &mkp MB2    &kp ENTER   &kp BACKSPACE                                                &lt 3 END
             >;
             sensor-bindings = <&scroll_up_down>;
         };
 
         layer_1 {
             bindings = <
-&kp N1            &kp N2            &kp N3             &kp N4            &kp N5                                                  &kp N6             &kp N7         &kp N8           &kp N9               &kp N0
-&kp LS(N1)        &kp SQT           &kp LS(N3)         &kp LBKT          &custom_ht PERIOD LS(LBKT)         &kp INT1             &kp LS(MINUS)      &kp LS(N8)     &kp RBKT         &kp LS(RBKT)         &custom_ht MINUS LS(SEMI)
-&kp LS(SLASH)     &kp LS(N4)        &kp LS(N5)         &kp LS(N6)        &kp LS(N2)       &kp SEMI          &kp LS(INT_YEN)      &kp INT_YEN        &kp LS(N9)     &kp NON_US_HASH  &kp LS(NON_US_HASH)  &kp ASTERISK
-&trans            &kp LANG5         &trans             &trans            &trans           &trans            &trans               &trans                                                                  &kp LS(MINUS)
+&kp N1            &kp N2                     &kp N3             &kp N4            &kp N5                                                                        &kp N6                         &kp N7         &kp N8           &kp N9               &kp N0
+&kp LS(N1)        &custom_ht SEMI SQT        &kp LS(N3)         &kp LBKT          &custom_ht LS(INT_YEN) SLASH                   &kp LS(SEMI)                   &kp MINUS                      &kp LS(N8)     &kp RBKT         &kp LS(RBKT)         &custom_ht LS(COMMA) LS(PERIOD)
+&kp LS(SLASH)     &custom_ht INT_YEN LS(N4)  &kp LS(N5)         &kp LS(N6)        &kp LS(N2)                    &kp LS(LBKT)     &kp LS(SQT)                    &custom_ht LS(INT_YEN) SLASH   &kp LS(N9)     &kp NON_US_HASH  &kp LS(NON_US_HASH)  &kp LS(MINUS)
+&trans            &kp INT4                   &kp INT5           &trans            &trans                        &trans           &trans                         &trans                                                                              &kp HOME
             >;
             sensor-bindings = <&scroll_right_left>;
         };
 
         layer_2 {
             bindings = <
-// ▼ 右上を &mo_to 3 0 (長押しでL3、タップでL0へ) に変更
-&trans  &trans  &trans  &trans  &trans                                 &trans    &trans    &trans    &mkp MB3       &to 0
-&trans  &trans  &trans  &trans  &trans            &trans    &mkp MB5   &mkp MB1  &MB1_INT4_to0  &mkp MB2  &mkp MB4
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans     &trans    &trans         &trans    &to 2
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans                                        &trans
+&trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans            &trans   &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans   &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans   &trans                          &trans
             >;
             sensor-bindings = <&scroll_up_down>;
         };
 
         layer_3 {
             bindings = <
-&kp F7   &kp LS(TAB)  &kp TAB      &kp LC(TAB)  &kp PSCRN                                      &kp LC(LEFT)  &kp C_VOL_DN  &kp C_VOL_UP  &kp UP        &kp F10
-&kp LSHIFT   &kp HOME     &kp END      &kp ESCAPE  &kp DELETE           &trans    &kp LC(RIGHT)  &kp LC(BSPC)  &kp LEFT      &kp DOWN      &kp RIGHT
-&kp F1  &kp F2       &kp F3       &kp F4       &kp F5     &kp F11   &kp F12   &kp F6          &kp F8        &kp F9        &trans        &trans
-&trans  &trans       &trans       &trans       &trans     &trans    &trans    &trans                                                &trans
+&kp F7      &kp LS(TAB)  &kp TAB      &kp LC(TAB)  &kp PSCRN                             &kp C_VOL_DN   &kp C_VOL_UP  &kp UP    &kp UP     &kp F10
+&kp LSHIFT  &mkp MB4     &mkp MB3     &mkp MB5     &kp DELETE          &trans            &kp LC(RIGHT)  &kp LEFT      &kp DOWN  &kp RIGHT  &trans
+&kp F2      &kp F4       &kp F5       &kp F11      &kp F12     &trans  &trans            &trans         &trans        &trans    &trans     &trans
+&trans      &trans       &trans       &trans       &trans      &trans  &trans            &kp DELETE                                        &trans
             >;
             sensor-bindings = <&inc_dec_kp TAB LS(TAB)>;
         };
