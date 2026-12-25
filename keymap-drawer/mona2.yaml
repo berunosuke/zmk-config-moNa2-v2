@@ -16,17 +16,17 @@ layers:
   - A
   - O
   - {t: ',', h: .}
-  - '-'
+  - UP
   - K
   - T
   - N
   - S
   - H
   - LEFT CONTROL
-  - X
-  - C
+  - {t: C, h: X}
   - V
-  - Q
+  - {t: '-', h: Q}
+  - DOWN
   - LEFT
   - RIGHT
   - G
@@ -34,7 +34,7 @@ layers:
   - M
   - {t: Z, h: J}
   - B
-  - LALT
+  - {t: F7, h: LALT}
   - LGUI
   - {t: /, h: LSHIFT}
   - {t: INT5, h: '1'}
@@ -42,7 +42,7 @@ layers:
   - '&mkp MB2'
   - ENTER
   - BACKSPACE
-  - {t: END, h: '2'}
+  - {t: END, h: '3'}
   '1':
   - '1'
   - '2'
@@ -55,37 +55,37 @@ layers:
   - '9'
   - '0'
   - Sft+1
-  - ''''
+  - {t: '''', h: ;}
   - Sft+3
   - '['
-  - {t: 'Sft+[', h: .}
-  - INT1
-  - Sft+-
+  - {t: /, h: Sft+INT YEN}
+  - Sft+;
+  - '-'
   - Sft+8
   - ']'
   - Sft+]
-  - {t: Sft+;, h: '-'}
+  - {t: Sft+., h: 'Sft+,'}
   - Sft+/
-  - Sft+4
+  - {t: Sft+4, h: INT YEN}
   - Sft+5
   - Sft+6
   - Sft+2
-  - ;
-  - Sft+INT YEN
-  - INT YEN
+  - Sft+[
+  - Sft+'
+  - {t: /, h: Sft+INT YEN}
   - Sft+9
   - '#'
   - Sft+#
-  - '*'
+  - Sft+-
   - {t: ▽, type: trans}
-  - LANG5
-  - {t: ▽, type: trans}
+  - INT4
+  - INT5
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Sft+-
+  - HOME
   '2':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -95,19 +95,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&mkp MB3'
-  - {t: default, h: toggle}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&mkp MB5'
-  - '&mkp MB1'
-  - '&MB1_INT4_to0'
-  - '&mkp MB2'
-  - '&mkp MB4'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -119,7 +106,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '2', h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -128,39 +114,48 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   '3':
   - {t: F7, type: held}
   - Sft+TAB
   - TAB
   - Ctl+TAB
   - PSCRN
-  - Ctl+LEFT
   - VOL DN
   - VOL UP
   - UP
+  - UP
   - F10
   - LSHIFT
-  - HOME
-  - END
-  - ESCAPE
+  - '&mkp MB4'
+  - '&mkp MB3'
+  - '&mkp MB5'
   - DELETE
   - {t: ▽, type: trans}
   - Ctl+RIGHT
-  - Ctl+BSPC
   - LEFT
   - DOWN
   - RIGHT
-  - F1
+  - {t: ▽, type: trans}
   - F2
-  - F3
   - F4
   - F5
   - F11
   - F12
-  - F6
-  - F8
-  - F9
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -171,6 +166,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - DELETE
   - {t: ▽, type: trans}
   '4':
   - {t: ▽, type: trans}
@@ -220,3 +220,5 @@ combos:
   k: {t: ESC, h: '4'}
 - p: [11, 12]
   k: TAB
+- p: [22, 23]
+  k: Alt+TAB
